@@ -1,0 +1,72 @@
+# --- Node / Frontend ---
+node_modules/
+dist/
+build/
+.vite/
+*.tsbuildinfo
+.npm/
+.pnpm-store/
+.yarn/
+.parcel-cache/
+
+# --- Python / Blender add-on ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# --- Blender ---
+*.blend1
+*.blend2
+*.blend3
+*.blend@
+
+# --- Client data (CRITICAL: never commit) ---
+clients/
+client-models/
+*-model.glb
+*-config.yaml
+*.private.glb
+
+# --- Build artifacts for distribution ---
+*.zip
+release/
+
+# --- Environment / secrets ---
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# --- Editor / OS ---
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.shared.json
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Logs ---
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- Examples allowlist ---
+# examples/apartment-demo.glb is committed (synthetic, not a real client)
+# examples/fake-hass.json is committed (mock data for local dev)
